@@ -1,0 +1,1 @@
+https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-application-properties.html#devtools-properties need to configure application
