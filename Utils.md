@@ -3,3 +3,9 @@ https://docs.spring.io/spring-boot/docs/current/reference/html/appendix-applicat
 https://www.journaldev.com/6672/mongodb-tutorial
 
 https://bezkoder.com/spring-boot-pagination-filter-jpa-pageable/
+
+### Deployment 
+https://medium.com/@umairnadeem/deploy-to-aws-using-docker-compose-simple-210d71f43e67
+https://medium.com/@jameshamann/setting-up-an-ubuntu-ec2-instance-from-scratch-78a166167a22
+https://blog.ippon.tech/deploytoecswithgithubaction/
+https://console.aws.amazon.com/ecs/home?region=us-east-1#/firstRun
