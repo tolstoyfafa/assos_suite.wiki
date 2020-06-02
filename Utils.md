@@ -9,3 +9,5 @@ https://medium.com/@umairnadeem/deploy-to-aws-using-docker-compose-simple-210d71
 https://medium.com/@jameshamann/setting-up-an-ubuntu-ec2-instance-from-scratch-78a166167a22
 https://blog.ippon.tech/deploytoecswithgithubaction/
 https://console.aws.amazon.com/ecs/home?region=us-east-1#/firstRun
+
+https://aws.amazon.com/blogs/opensource/github-actions-aws-fargate/#
