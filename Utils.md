@@ -16,6 +16,9 @@ https://medium.com/oceanize-geeks/how-to-integrate-free-ssl-certificate-into-aws
 
 https://www.callicoder.com/spring-boot-mysql-react-docker-compose-example/
 
+
+https://www.digitalocean.com/community/tutorials/how-to-use-traefik-as-a-reverse-proxy-for-docker-containers-on-ubuntu-18-04
+
 # Monotoring 
 https://tools.keycdn.com/performance?url=https://tdutrion.github.io/demo-jekyll/about/
 - gtmetrix
