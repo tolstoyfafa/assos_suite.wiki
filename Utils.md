@@ -23,3 +23,7 @@ https://tools.keycdn.com/performance?url=https://tdutrion.github.io/demo-jekyll/
 - https://observatory.mozilla.org/
 ## site vitrine
 https://html5up.net/
+
+## commandes utils
+cat TOKEN.txt | docker login https://docker.pkg.github.com -u USERNAME --password-stdin
+
