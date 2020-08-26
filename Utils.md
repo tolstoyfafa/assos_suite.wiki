@@ -31,4 +31,7 @@ https://html5up.net/
 cat TOKEN.txt | docker login https://docker.pkg.github.com -u USERNAME --password-stdin
 
 ## launch on cli
-mvn spring-boot:run -Dspring-boot.run.profiles=
+mvn spring-boot:run -Dspring-boot.run.profiles=dev
+
+## opens ssel test mail server 
+openssl s_client -starttls smtp -connect  localhost:20025
