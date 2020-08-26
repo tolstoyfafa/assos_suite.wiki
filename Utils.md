@@ -38,3 +38,9 @@ mvn spring-boot:run -Dspring-boot.run.profiles=dev
 
 ## opens ssel test mail server 
 openssl s_client -starttls smtp -connect  localhost:20025
+
+## Why react ??
+- rapidity thanks to Virtual Dom
+- reusabale ans clearer of components 
+- maintained by Facebook
+- popularity and hirability 
