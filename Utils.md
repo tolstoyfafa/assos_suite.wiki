@@ -32,6 +32,9 @@ https://html5up.net/
 
 ## commandes utils
 cat TOKEN.txt | docker login https://docker.pkg.github.com -u USERNAME --password-stdin
+```bash
+docker build --build-arg DOMAIN=faycal --build-arg PORT=8080 -f frontend/Dockerfile-prod -t assos frontend
+```
 
 ## launch on cli
 mvn spring-boot:run -Dspring-boot.run.profiles=dev
