@@ -47,3 +47,7 @@ openssl s_client -starttls smtp -connect  localhost:20025
 - reusabale ans clearer of components 
 - maintained by Facebook
 - popularity and hirability 
+
+
+### VM adress
+51.75.15.214
