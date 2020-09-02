@@ -51,3 +51,5 @@ openssl s_client -starttls smtp -connect  localhost:20025
 
 ### VM adress
 51.75.15.214
+## treafik
+https://gist.github.com/Mau5Machine/00401feb19433cf0387cc66c8e90c26c
